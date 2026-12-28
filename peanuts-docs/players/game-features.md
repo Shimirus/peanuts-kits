@@ -375,7 +375,7 @@ Machine-readable version: [catalog/game-features.tsv](../../catalog/game-feature
 | Pokémon Sword | `0100ABF008968000` | Released | 0.2.3 | - | - | Supported | patches | fps, aspect, shaders | Adreno 740 (turnip), Adreno 740 (qualcomm) |
 | Pokémon Violet | `01008F6008C5E000` | Released | 0.2.3 | - | - | 1.0.0: Untested, 4.0.0: Experimental | - | fps, shaders | Adreno 740 (turnip) |
 | Pokémon: Let's Go, Eevee! | `0100187003A36000` | Released | 0.2.3 | - | - | Experimental | - | shaders | Adreno 740 (turnip) |
-| Pokémon: Let's Go, Pikachu! | `010003F003A34000` | Released | 0.2.3 | - | - | Supported | - | shaders | Adreno 740 (turnip), Adreno 740 (qualcomm) |
+| Pokémon: Let's Go, Pikachu! | `010003F003A34000` | Released | 0.2.3 | - | - | Supported | - | shaders | Adreno 740 (turnip), Adreno 740 (qualcomm), ANGLE (Imagination Technologies, Vulkan 1.4.344 (PowerVR C-Series CXTP-48-1536 MC1 (0x70061042)), PowerVR C-Series Vulkan Driver-1.677.310) (imagination) |
 | Portal | `01007BB017812000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
 | Portal 2 | `0100ABD01785C000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
 | Prince of Persia: The Lost Crown | `0100210019428000` | Released | 0.2.3 | - | 2 | Supported | - | shaders | Adreno 740 (turnip) |

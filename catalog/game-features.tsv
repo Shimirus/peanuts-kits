@@ -4,7 +4,7 @@ title_id	name	released	min_app	needs	engine	engine_baseline	tested	requirements	
 0100005027A18000	Graveyard Keeper 2	yes	0.2.3		custom		Untested		shaders	
 010000E00E612000	Pixel Puzzle Makeout League	yes	0.2.3		custom		Untested		shaders	
 010001000EB0C000	Circuit Superstars	yes	0.2.3		custom	3	Supported		shaders	Adreno 650 (turnip)
-010003F003A34000	Pokémon: Let's Go, Pikachu!	yes	0.2.3		custom		Supported		shaders	Adreno 740 (turnip), Adreno 740 (qualcomm)
+010003F003A34000	Pokémon: Let's Go, Pikachu!	yes	0.2.3		custom		Supported		shaders	Adreno 740 (turnip), Adreno 740 (qualcomm), ANGLE (Imagination Technologies, Vulkan 1.4.344 (PowerVR C-Series CXTP-48-1536 MC1 (0x70061042)), PowerVR C-Series Vulkan Driver-1.677.310) (imagination)
 010005501E68C000	Ace Attorney Investigations Collection	yes	0.2.3		unity		Untested		shaders	
 010006E0230AC000	Tales of Eternia Remastered	yes	0.2.3		unity		Supported	qcom-push-desc	shaders	Adreno 740 (turnip), Adreno 740 (qualcomm)
 0100082010A4E000	Voxelgram	yes	0.2.3		custom		Untested		shaders	
