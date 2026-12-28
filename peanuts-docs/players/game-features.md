@@ -38,7 +38,7 @@ Machine-readable version: [catalog/game-features.tsv](../../catalog/game-feature
 | 13 Sentinels: Aegis Rim (Japan) | `010045C014650000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
 | 80's OVERDRIVE | `01006B1011B9E000` | Released | 0.2.3 | - | - | Supported | - | shaders | Adreno 830 (qualcomm), Adreno 830 (turnip) |
 | Absolum | `0100A83022A22000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
-| Ace Attorney Investigations Collection | `010005501E68C000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
+| Ace Attorney Investigations Collection | `010005501E68C000` | Released | 0.2.3 | - | - | Supported | - | shaders | Adreno 740 (turnip) |
 | Advance Wars 1+2: Re-Boot Camp | `0100300012F2A000` | Released | 0.2.3 | - | - | Experimental | - | fps, shaders | Adreno 740 (turnip) |
 | AI: THE SOMNIUM FILES | `010089B00D09C000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
 | AI: THE SOMNIUM FILES - nirvanA Initiative | `0100713016CCC000` | Released | 0.2.3 | - | - | Supported | - | fps, shaders | Adreno 740 (turnip) |
