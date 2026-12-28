@@ -184,7 +184,7 @@ Machine-readable version: [catalog/game-features.tsv](../../catalog/game-feature
 | Football Manager 26 Touch | `0100D4A023450000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
 | Gabby's Dollhouse: Ready to Party | `0100F69020BD8000` | Released | 0.2.3 | - | 3 | Supported | - | shaders | Adreno 740 (turnip) |
 | Ghost Trick: Phantom Detective | `010029B018432000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
-| GOD EATER 3 | `01001C700873E000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
+| GOD EATER 3 | `01001C700873E000` | Released | 0.2.3 | - | - | Broken | - | shaders | Adreno 830 (turnip) |
 | Godzilla: Destroy All Monsters Melee Remastered | `0100A00026D70000` | Released | 0.2.3 | - | 3 | Supported | - | recommend, shaders | Adreno 740 (turnip) |
 | Golf Story | `0100779004172000` | Released | 0.2.3 | - | 3 | Supported | - | shaders | Adreno 740 (turnip) |
 | Good Job! | `0100B0500FE4E000` | Released | 0.2.3 | - | 1 | Supported | - | recommend, fps, shaders | Adreno 740 (turnip) |

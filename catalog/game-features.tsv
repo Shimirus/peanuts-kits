@@ -47,7 +47,7 @@ title_id	name	released	min_app	needs	engine	engine_baseline	tested	requirements	
 01001B90277BE000	Woodo	yes	0.2.3		unity	3	Verified		shaders	Adreno 740 (turnip)
 01001BB01E8E2000	FANTASIAN Neo Dimension	yes	0.2.3		unity		1.0.0: Untested, 1.0.2: Supported		shaders	Adreno 740 (turnip)
 01001BE01908C000	HOT WHEELS UNLEASHED 2 - Turbocharged	yes	0.2.3		ue4		Supported	qcom-push-desc	recommend,fps,shaders	Adreno 740 (turnip), Adreno 740 (qualcomm)
-01001C700873E000	GOD EATER 3	yes	0.2.3		custom		Untested		shaders	
+01001C700873E000	GOD EATER 3	yes	0.2.3		custom		Broken		shaders	Adreno 830 (turnip)
 01001C8016B4E000	FIFA 23 Legacy Edition	no	0.3.0		custom	4	Supported		shaders	Adreno 650 (turnip)
 01001D301B83A000	Neva	yes	0.2.3		unity		Supported		shaders	Adreno 740 (turnip)
 01001DC025BC4000	Toy Story 3 Complete Edition	yes	0.2.3		custom		Untested		shaders	
