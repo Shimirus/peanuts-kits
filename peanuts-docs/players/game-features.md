@@ -546,7 +546,7 @@ Machine-readable version: [catalog/game-features.tsv](../../catalog/game-feature
 | Xenoblade Chronicles 2 (Japan) | `0100F3400332C000` | Released | 0.2.3 | - | - | Supported | - | fps, shaders | Adreno 840 (turnip), Adreno 840 (qualcomm) |
 | Xenoblade Chronicles 3 | `010074F013262000` | Released | 0.2.3 | - | - | Supported | - | fps, shaders | Adreno 740 (turnip), Adreno 740 (qualcomm) |
 | Xenoblade Chronicles X: Definitive Edition | `0100453019AA8000` | Released | 0.2.3 | - | - | Experimental | - | fps, aspect, shaders | - |
-| Xenoblade Chronicles: Definitive Edition | `0100FF500E34A000` | Released | 0.2.3 | - | - | 1.1.2: Supported, 2.0.0: Untested | patches | options, recommend, fps, shaders | Adreno 740 (turnip), Adreno 740 (qualcomm), Adreno 840 (turnip) |
+| Xenoblade Chronicles: Definitive Edition | `0100FF500E34A000` | Released | 0.2.3 | - | - | 1.1.2: Supported, 2.0.0: Verified | patches | options, recommend, fps, shaders | Adreno 740 (turnip), Adreno 740 (qualcomm), Adreno 840 (turnip), Adreno 830 (turnip) |
 | Yakuza Kiwami | `0100C9801FEE6000` | Released | 0.2.3 | - | 3 | Untested | patches, extra-py | fps, shaders | - |
 | Yoru, Tomosu | `0100C2901153C000` | Released | 0.2.3 | - | - | Untested | - | aspect, shaders | - |
 | Yoshi's Crafted World | `01006000040C2000` | Released | 0.2.3 | - | - | Supported | - | fps, shaders, prewarm | Adreno 750 (turnip), Adreno 750 (qualcomm), Adreno 740 (turnip) |
