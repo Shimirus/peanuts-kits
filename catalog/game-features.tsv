@@ -317,7 +317,7 @@ title_id	name	released	min_app	needs	engine	engine_baseline	tested	requirements	
 010093C0215B4000	The Hundred Line -Last Defense Academy-	yes	0.2.3		custom		Supported		fps,shaders	Adreno 740 (qualcomm), Adreno 740 (turnip)
 010095300B6A4000	South Park: The Stick of Truth	yes	0.2.3		custom		Untested	patches	shaders	
 0100965017338000	Super Mario Party Jamboree	yes	0.2.3		custom	2	Supported		shaders	Adreno 740 (turnip), Adreno 830 (turnip)
-010097100EDD6000	Little Nightmares II	yes	0.2.3		ue4		Untested		shaders	
+010097100EDD6000	Little Nightmares II	yes	0.2.3		ue4		Supported		shaders	Adreno 650 (turnip)
 01009720213B0000	CAPTAIN TSUBASA 2: WORLD FIGHTERS	yes	0.2.3		ue4		Experimental		aspect,shaders	Adreno 740 (turnip), Adreno 740 (qualcomm)
 010097F018538000	DAVE THE DIVER	yes	0.2.3		unity		Experimental		fps,aspect,shaders	Adreno 740 (turnip), Adreno 740 (qualcomm)
 01009970122E4000	Borderlands 3 Ultimate Edition	yes	0.2.3		ue4		Supported		fps,shaders	Adreno 740 (turnip), Adreno 740 (qualcomm)

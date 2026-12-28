@@ -249,7 +249,7 @@ app. In the app, Library › Kits shows each game's kit, its version and what ch
 | LEGO MARVEL Super Heroes | `01006F600FFC8000` | 1.0.1 | Supported | [1.0.4](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01006F600FFC8000) | No | <a href="https://github.com/intermission88"><img src="https://img.shields.io/badge/intermission88-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="intermission88"></a> |
 | Library Of Ruina | `0100E7A019246000` | 1.03 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100E7A019246000) | No |  |
 | Life is Strange Remastered | `0100DC301186A000` | 1.0.0 | Supported | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100DC301186A000) | No | <a href="https://github.com/cesarstimer"><img src="https://img.shields.io/badge/cesarstimer-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="cesarstimer"></a> |
-| Little Nightmares II | `010097100EDD6000` | 1.4 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010097100EDD6000) | No |  |
+| Little Nightmares II | `010097100EDD6000` | 1.4 | Supported | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010097100EDD6000) | No |  |
 | Little Nightmares III | `010066101A55A000` | 1.2.1 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010066101A55A000) | No |  |
 | LIVE A LIVE | `0100C29017106000` | 1.0.0 | Supported | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100C29017106000) | No |  |
 | Live A Live | `0100CF801776C000` | 1.0.1 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100CF801776C000) | No |  |

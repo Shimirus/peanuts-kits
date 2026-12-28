@@ -237,7 +237,7 @@ Machine-readable version: [catalog/game-features.tsv](../../catalog/game-feature
 | LEGO MARVEL Super Heroes | `01006F600FFC8000` | Released | 0.2.3 | - | - | Supported | - | shaders | Adreno 740 (turnip), Adreno 740 (qualcomm) |
 | Library Of Ruina | `0100E7A019246000` | Released | 0.2.3 | - | - | Untested | patches | shaders | - |
 | Life is Strange Remastered | `0100DC301186A000` | Released | 0.2.3 | - | - | Supported | - | fps, shaders | Adreno 825 (turnip) |
-| Little Nightmares II | `010097100EDD6000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
+| Little Nightmares II | `010097100EDD6000` | Released | 0.2.3 | - | - | Supported | - | shaders | Adreno 650 (turnip) |
 | Little Nightmares III | `010066101A55A000` | Released | 0.2.3 | - | - | Untested | - | fps, shaders | - |
 | LIVE A LIVE | `0100C29017106000` | Released | 0.2.3 | - | - | Supported | - | fps, shaders | Adreno 750 (turnip) |
 | Live A Live | `0100CF801776C000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
