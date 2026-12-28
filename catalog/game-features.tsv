@@ -145,7 +145,7 @@ title_id	name	released	min_app	needs	engine	engine_baseline	tested	requirements	
 010049901D704000	Shin chan: Shiro and the Coal Town	yes	0.2.3		unity	3	Supported		shaders	Adreno 740 (qualcomm), Adreno 740 (turnip)
 01004A4010FEA000	Bayonetta 3	yes	0.2.3		custom		Supported		fps,shaders	
 01004AB00A260000	DARK SOULS: REMASTERED	yes	0.2.3		custom		Supported	patches	fps,shaders	Adreno 740 (turnip), Adreno 740 (qualcomm)
-01004AD014BF0000	Sonic Frontiers	yes	0.2.3		custom		Supported		shaders	Adreno 740 (turnip), Adreno 740 (qualcomm)
+01004AD014BF0000	Sonic Frontiers	yes	0.2.3		custom		Supported		shaders	Adreno 740 (turnip), Adreno 740 (qualcomm), Adreno 830 (turnip)
 01004B100BDA2000	KEMONO FRIENDS PICROSS	yes	0.2.3		custom		Untested		shaders	
 01004B10157F2000	Persona 5 Royal (Asia)	yes	0.2.3		custom	1	Experimental		fps,aspect,shaders	Adreno 750 (turnip), Adreno 829 (qualcomm), Adreno 829 (turnip)
 01004B800AF5A000	Bloodstained: Curse of the Moon	yes	0.2.3		custom		Untested		shaders	

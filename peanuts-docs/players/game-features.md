@@ -423,7 +423,7 @@ Machine-readable version: [catalog/game-features.tsv](../../catalog/game-feature
 | SIGNALIS | `0100307018934000` | Released | 0.2.3 | - | 2 | Supported | - | recommend, shaders | Adreno 740 (turnip), Adreno 740 (qualcomm) |
 | Silver Pines | `0100D5B026844000` | Released | 0.2.3 | - | - | Verified | - | shaders | Adreno 740 (turnip) |
 | Slots & Daggers | `0100A23026CF6000` | Released | 0.2.3 | - | - | Supported | - | shaders | Adreno 650 (turnip), Adreno 740 (qualcomm) |
-| Sonic Frontiers | `01004AD014BF0000` | Released | 0.2.3 | - | - | Supported | - | shaders | Adreno 740 (turnip), Adreno 740 (qualcomm) |
+| Sonic Frontiers | `01004AD014BF0000` | Released | 0.2.3 | - | - | Supported | - | shaders | Adreno 740 (turnip), Adreno 740 (qualcomm), Adreno 830 (turnip) |
 | Sonic Racing CrossWorlds | `01006E001823C000` | Released | 0.2.3 | - | 3 | Supported | - | fps, shaders | Adreno 740 (turnip) |
 | Sonic Superstars | `01008F701C074000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
 | SONIC X SHADOW GENERATIONS | `01005EA01C0FC000` | Released | 0.2.3 | - | 1 | Supported | - | fps, shaders | Adreno 740 (turnip) |
