@@ -10,5 +10,6 @@ app_version = "0.2.3"
 status = "playable"
 minutes = 10
 tested_on = "2027-01-02"
+log = "https://github.com/user-attachments/files/37106588/play-log-terraria-1.0.0.log"
 by = "Shimirus"
 notes = "A new medium world was created, then about 10 minutes of play in it, single player. No fault seen in picture or sound. The save was kept after closing the game and starting it again."
